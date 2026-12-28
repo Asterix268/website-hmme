@@ -165,6 +165,7 @@ a:hover { text-decoration-thickness: 2px; }
 .orang p { color: var(--tinta-2); }
 .divisi { display: grid; gap: 1.25rem 4rem; padding-block: 2.5rem; border-top: 1px solid var(--garis); }
 .divisi h2 + p { margin-top: 0.4rem; max-width: 42rem; font-size: 1.1rem; }
+.divisi-tautan { margin-top: 0.75rem; }
 .divisi h3 { margin: 1.5rem 0 0.4rem; font-size: 1rem; }
 .divisi ul { padding-left: 1.2rem; list-style: disc; }
 .bidang { display: grid; gap: 1.25rem 2rem; margin-top: 1.5rem; }
