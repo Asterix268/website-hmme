@@ -186,6 +186,7 @@ const pengaturan = defineType({
     defineField({ name: 'x', title: 'Username X', type: 'string' }),
     defineField({ name: 'linkedin', title: 'Tautan LinkedIn', type: 'url' }),
     defineField({ name: 'youtube', title: 'Tautan YouTube', type: 'url' }),
+    defineField({ name: 'linktree', title: 'Tautan Linktree', type: 'url' }),
     defineField({
       name: 'formKontak',
       title: 'Google Form kontak',
