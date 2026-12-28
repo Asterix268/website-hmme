@@ -5,6 +5,9 @@ import { KATEGORI_BERITA, type Berita, type Foto, type Kegiatan } from '@/lib/ti
 
 export const Contoh = ({ jika }: { jika?: boolean }) => (jika ? <span className="contoh">Contoh isi</span> : null)
 
+/** Tagar kabinet. Bentuk hurufnya (The Seasons) diambil dari GDV sebagai gambar vektor. */
+export const Tagar = () => <span className="tagar" role="img" aria-label="#BermuaraDiLangit #RuangPertumbuhan" />
+
 export const Kosong = ({ children }: { children: React.ReactNode }) => <p className="kosong">{children}</p>
 
 export function JudulHalaman({ judul, children }: { judul: string; children?: React.ReactNode }) {

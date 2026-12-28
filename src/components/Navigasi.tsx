@@ -1,5 +1,6 @@
 'use client'
 
+import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useEffect, useState } from 'react'
@@ -28,7 +29,10 @@ export function Navigasi() {
   return (
     <header className="kepala">
       <div className="wadah kepala-isi">
-        <Link href="/" className="merek">HMME ITB</Link>
+        <Link href="/" className="merek" aria-label="Beranda HMME “Atmosphaira” ITB">
+          <Image src="/gdv/logo-hmme.webp" alt="" width={44} height={44} priority />
+          <span>Himpunan Mahasiswa Meteorologi<b>“ATMOSPHAIRA” ITB</b></span>
+        </Link>
         <nav id="menu" className={buka ? 'menu buka' : 'menu'} aria-label="Menu utama">
           {MENU.map(([href, nama]) => (
             <Link

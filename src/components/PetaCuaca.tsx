@@ -1,5 +1,6 @@
 import { ambilCuaca } from '@/lib/integrasi'
 import { jam } from '@/lib/format'
+import { Tagar } from './Bagian'
 import { CONTOH, namaArah, namaCuaca, PlotStasiun } from './PlotStasiun'
 
 /** Peta garis arus dengan plot stasiun Bandung. Koordinat Bandung di peta: (1035, 353). */
@@ -43,6 +44,7 @@ export async function PetaCuaca({ children }: { children: React.ReactNode }) {
             </p>
           </div>
         </details>
+        <Tagar />
       </div>
     </section>
   )
