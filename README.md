@@ -57,6 +57,12 @@ Jangan pernah menyimpan token atau API key di dalam repo. Taruh di `.env.local` 
 3. Klik Deploy. Setiap perubahan di branch `main` akan otomatis terbit.
 4. Tambahkan domain di pengaturan proyek. Untuk `hmme.itb.ac.id`, data DNS-nya perlu dipasang oleh pengelola domain ITB.
 
+## Identitas visual
+
+Tampilan mengikuti GDV HMME 2026: warna di bagian atas `src/app/gaya.css`, logo dan lambang divisi di `public/gdv/`. Judul memakai Baskervville miring tebal dan isi memakai Inter, keduanya font bebas. The Seasons adalah font berlisensi, jadi hanya tagar kabinet yang disimpan sebagai gambar vektor (`public/gdv/tagar.svg`), bukan berkas fontnya.
+
+Saat kabinet berganti, cukup ubah warna di `gaya.css` dan ganti berkas di `public/gdv/` dengan nama yang sama.
+
 ## Struktur kode
 
 ```
