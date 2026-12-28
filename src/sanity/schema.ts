@@ -95,6 +95,7 @@ const divisi = defineType({
     wajib('nama', 'Nama'),
     defineField({ name: 'lambang', title: 'Lambang', type: 'string', ...pilihan(LAMBANG) } as any),
     wajib('deskripsi', 'Tugas utama', 'text', { rows: 3 }),
+    defineField({ name: 'tautan', title: 'Situs web (kalau ada)', type: 'url' }),
     defineField({
       name: 'bidang',
       title: 'Bidang di dalam divisi',
