@@ -81,14 +81,107 @@ export const kegiatan: Kegiatan[] = [
 ]
 
 export const divisi: Divisi[] = [
-  // Nama divisi mengikuti GDV HMME 2026.
-  ...(['gensec', 'od', 'spd', 'internal', 'external', 'medcom'] as const).map((lambang) => ({
-    nama: LAMBANG[lambang],
-    lambang,
+  // Nama divisi mengikuti GDV HMME 2026, tugasnya diringkas dari OKR badan pengurus 2026.
+  {
+    nama: LAMBANG.gensec,
+    lambang: 'gensec',
     deskripsi: 'Jelaskan tugas utama divisi ini dalam satu atau dua kalimat.',
-    proker: ['Nama program kerja'],
     contoh: true,
-  })),
+  },
+  {
+    nama: LAMBANG.od,
+    lambang: 'od',
+    deskripsi: 'Merawat cara kerja organisasi: kaderisasi, pengembangan anggota, dan pendampingan kepanitiaan.',
+    bidang: [
+      {
+        nama: 'Human Resources',
+        tugas: 'Memetakan minat dan kompetensi anggota, mengatur rekrutmen magang, mengevaluasi kinerja, dan memberi apresiasi.',
+      },
+      {
+        nama: 'Project Management',
+        tugas: 'Mendampingi kepanitiaan dari pemilihan ketua sampai evaluasi, serta menyiapkan pelaksanaan kaderisasi.',
+      },
+    ],
+    proker: [
+      'Kaderisasi Awal Atmosphaira (KILAT)',
+      'Sekolah Pendiklat Atmosphaira (SKENA)',
+      'Sekolah Tahap Akhir Kaderisasi untuk Atmosphaira',
+      'Magang badan pengurus',
+    ],
+  },
+  {
+    nama: LAMBANG.spd,
+    lambang: 'spd',
+    deskripsi: 'Mengembangkan keilmuan meteorologi, kesiapan karier, dan prestasi lomba anggota.',
+    bidang: [
+      {
+        nama: 'Science & Research',
+        tugas: 'Menyusun kajian meteorologi, mengadakan diskusi keilmuan, dan mengelola prediksi cuaca Anemos untuk Bandung dan Jatinangor.',
+      },
+      {
+        nama: 'Professional Development',
+        tugas: 'Mengadakan pelatihan instrumentasi dan persiapan karier, serta mengumpulkan info magang dan pengalaman kerja praktik.',
+      },
+      {
+        nama: 'Competition & Creation',
+        tugas: 'Mendata dan membagikan info lomba, mencarikan mentor atau tim, dan menggarap karya keilmuan bersama anggota.',
+      },
+    ],
+    proker: [
+      'Prediksi cuaca Anemos',
+      'Diskusi keilmuan mingguan',
+      'Pelatihan instrumentasi',
+      'Buku Saku KP/Magang',
+      'Tracer study alumni',
+    ],
+  },
+  {
+    nama: LAMBANG.internal,
+    lambang: 'internal',
+    deskripsi: 'Menjaga kebersamaan, kesejahteraan, dan fasilitas anggota himpunan.',
+    bidang: [
+      {
+        nama: 'Community Building',
+        tugas: 'Mempererat hubungan anggota lewat olahraga bersama dan apresiasi, serta membantu menyelesaikan konflik.',
+      },
+      {
+        nama: 'Student Welfare',
+        tugas: 'Mengadakan tutorial sebelum ujian, merawat arsip akademik, membagikan info beasiswa dan keringanan UKT, dan menyediakan ruang bercerita.',
+      },
+      {
+        nama: 'General Affairs',
+        tugas: 'Mengurus kebersihan sekretariat, inventaris, dan peminjaman barang himpunan.',
+      },
+    ],
+    proker: ['Olahraga rutin', 'Dies Natalis bersama HMO “Triton” ITB', 'Tutorial akademik', 'Panduan unduh data meteorologi'],
+  },
+  {
+    nama: LAMBANG.external,
+    lambang: 'external',
+    deskripsi: 'Membangun hubungan himpunan dengan pihak di dalam dan di luar kampus.',
+    bidang: [
+      {
+        nama: 'Extracampus',
+        tugas: 'Menjalin kerja sama dengan mitra, himpunan meteorologi lain, dan alumni, serta memetakan persebaran alumni.',
+      },
+      {
+        nama: 'Intracampus',
+        tugas: 'Berkolaborasi dengan lembaga di ITB, mengadakan diskusi bersama dosen, dan meneruskan informasi kampus ke anggota.',
+      },
+    ],
+    proker: ['Company visit', 'Kegiatan bersama alumni', 'Diskusi bersama dosen'],
+  },
+  {
+    nama: LAMBANG.medcom,
+    lambang: 'medcom',
+    deskripsi: 'Mengelola media, identitas visual, dan dokumentasi himpunan.',
+    bidang: [
+      { nama: 'Graphic Design', tugas: 'Membuat kebutuhan desain himpunan sesuai panduan identitas visual.' },
+      { nama: 'Strategic Communication', tugas: 'Merencanakan dan membuat konten media sosial himpunan.' },
+      { nama: 'Publication & Documentation', tugas: 'Mengatur penyebaran informasi dan mengarsipkan dokumentasi kegiatan.' },
+    ],
+    proker: ['Rekap bulanan kegiatan', 'Profil anggota inspiratif', 'Linktree himpunan'],
+  },
   {
     nama: 'BSO Zephyrus',
     deskripsi:

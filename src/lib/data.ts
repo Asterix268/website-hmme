@@ -43,7 +43,7 @@ export const ambilKegiatanCms = () =>
   )
 
 export const ambilDivisi = () =>
-  ambil<Divisi[]>(`*[_type == "divisi"] | order(urutan asc, nama asc) { nama, lambang, deskripsi, proker, anggota }`, awal.divisi)
+  ambil<Divisi[]>(`*[_type == "divisi"] | order(urutan asc, nama asc) { nama, lambang, deskripsi, bidang, proker, anggota }`, awal.divisi)
 
 export const ambilPengurus = () =>
   ambil<Pengurus[]>(

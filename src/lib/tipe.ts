@@ -62,6 +62,7 @@ export type Divisi = Contoh & {
   nama: string
   lambang?: Lambang | null
   deskripsi: string
+  bidang?: { nama: string; tugas: string }[] | null
   proker?: string[] | null
   anggota?: { nama: string; peran?: string }[] | null
 }
