@@ -15,6 +15,11 @@ export default async function Kontak() {
       <section className="bagian dua">
         <dl className="kontak">
           <dt>Instagram</dt><dd><a href={ig}>@{p.instagram}</a></dd>
+          {p.tiktok && <><dt>TikTok</dt><dd><a href={`https://www.tiktok.com/@${p.tiktok}`}>@{p.tiktok}</a></dd></>}
+          {p.x && <><dt>X</dt><dd><a href={`https://x.com/${p.x}`}>@{p.x}</a></dd></>}
+          {p.youtube && <><dt>YouTube</dt><dd><a href={p.youtube}>HMME “Atmosphaira” ITB</a></dd></>}
+          {p.linkedin && <><dt>LinkedIn</dt><dd><a href={p.linkedin}>HMME “Atmosphaira” ITB</a></dd></>}
+          {p.linktree && <><dt>Linktree</dt><dd><a href={p.linktree}>Semua tautan HMME</a></dd></>}
           {p.email && <><dt>Email</dt><dd><a href={`mailto:${p.email}`}>{p.email}</a></dd></>}
           <dt>Alamat</dt>
           <dd>{p.alamat}<br /><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('Labtek XI ITB Bandung')}`}>Buka di Google Maps</a></dd>
