@@ -1,0 +1,149 @@
+/**
+ * Isi yang tampil selama Sanity belum disambungkan.
+ * Yang bertanda `contoh: true` adalah pengganti sementara, bukan data himpunan.
+ * Berita di bawah diringkas dari meteo.itb.ac.id dan menautkan ke sumbernya.
+ */
+import type { Alumni, Berita, Divisi, Kegiatan, Pengaturan, Pengurus, Prestasi, Sumber } from './tipe'
+
+export const pengaturan: Pengaturan = {
+  pengantar:
+    'Rumah bagi mahasiswa Meteorologi ITB untuk belajar membaca atmosfer, berkegiatan, dan berbagi ilmunya ke masyarakat.',
+  alamat: 'Program Studi Meteorologi, Gedung Labtek XI Lt. 2, Jalan Ganesha No. 10, Bandung 40132',
+  instagram: 'atmosphairaitb',
+}
+
+export const berita: Berita[] = [
+  {
+    judul: 'Kunjungan ke BRIN Serpong dan PLTA–PLTS Cirata',
+    slug: 'kunjungan-brin-cirata-2025',
+    kategori: 'liputan',
+    tanggal: '2025-12-09',
+    ringkasan:
+      'Bersama Program Studi Meteorologi, mahasiswa mengunjungi BRIN di Serpong serta pembangkit listrik tenaga air dan surya di Cirata.',
+    tautan: 'https://meteo.itb.ac.id/?p=4289',
+  },
+  {
+    judul: 'Ngaguar Banjir Majalaya bersama BSO Zephyrus',
+    slug: 'ngaguar-banjir-majalaya-2024',
+    kategori: 'liputan',
+    tanggal: '2024-10-05',
+    ringkasan:
+      'BSO Zephyrus dan komunitas Jaga Balai mengajak warga Majalaya belajar mengurangi risiko banjir.',
+    tautan: 'https://meteo.itb.ac.id/?p=4415',
+  },
+  {
+    judul: 'Belajar bencana hidrometeorologi di SMAN 1 Majalaya',
+    slug: 'edukasi-sman-1-majalaya-2023',
+    kategori: 'liputan',
+    tanggal: '2023-10-16',
+    ringkasan: 'Sebanyak 29 mahasiswa Meteorologi mengisi kelas kebencanaan untuk siswa SMA Negeri 1 Majalaya.',
+    tautan: 'https://meteo.itb.ac.id/?p=4084',
+  },
+  {
+    judul: 'Open recruitment kepanitiaan',
+    slug: 'contoh-open-recruitment',
+    kategori: 'oprec',
+    tanggal: '2023-01-02',
+    ringkasan: 'Tulis posisi yang dibuka, syarat, dan cara mendaftar di sini.',
+    contoh: true,
+  },
+]
+
+export const kegiatan: Kegiatan[] = [
+  {
+    id: 'hms-2027',
+    judul: 'Hari Meteorologi Sedunia',
+    mulai: '2027-03-23T00:00:00+07:00',
+    seharian: true,
+    deskripsi: 'Diperingati setiap 23 Maret.',
+  },
+  {
+    id: 'cirata-2025',
+    judul: 'Kunjungan lapangan BRIN Serpong dan Cirata',
+    mulai: '2025-12-09T00:00:00+07:00',
+    seharian: true,
+    lokasi: 'Serpong dan Cirata',
+    tautan: 'https://meteo.itb.ac.id/?p=4289',
+  },
+  {
+    id: 'nbm-2024',
+    judul: 'Ngaguar Banjir Majalaya',
+    mulai: '2024-10-05T00:00:00+07:00',
+    seharian: true,
+    lokasi: 'Majalaya, Kabupaten Bandung',
+    tautan: 'https://meteo.itb.ac.id/?p=4415',
+  },
+]
+
+export const divisi: Divisi[] = [
+  {
+    nama: 'BSO Zephyrus',
+    deskripsi:
+      'Badan semi-otonom yang membawa ilmu meteorologi ke masyarakat, antara lain lewat edukasi bencana hidrometeorologi di Majalaya.',
+    proker: ['Ngaguar Banjir Majalaya', 'Edukasi bencana untuk siswa SMA'],
+  },
+  ...['pertama', 'kedua', 'ketiga'].map((n) => ({
+    nama: `Divisi ${n}`,
+    deskripsi: 'Jelaskan tugas utama divisi ini dalam satu atau dua kalimat.',
+    proker: ['Nama program kerja'],
+    contoh: true,
+  })),
+]
+
+export const pengurus: Pengurus[] = ['Ketua himpunan', 'Sekretaris', 'Bendahara', 'Ketua BSO Zephyrus'].map(
+  (jabatan) => ({ jabatan, nama: 'Nama pengurus', contoh: true }),
+)
+
+export const sumber: Sumber[] = [
+  {
+    judul: 'ME Library: materi kuliah',
+    kategori: 'materi',
+    deskripsi: 'Kumpulan materi di situs Program Studi Meteorologi.',
+    tautan: 'https://meteo.itb.ac.id/?page_id=2445&lang=id',
+  },
+  {
+    judul: 'ME Library: buku referensi',
+    kategori: 'materi',
+    deskripsi: 'Daftar buku di situs Program Studi Meteorologi.',
+    tautan: 'https://meteo.itb.ac.id/?page_id=2461&lang=id',
+  },
+  {
+    judul: 'WRF Users Page',
+    kategori: 'modul',
+    deskripsi: 'Panduan resmi, tutorial, dan unduhan model WRF dari NCAR.',
+    tautan: 'https://www2.mmm.ucar.edu/wrf/users/',
+  },
+  {
+    judul: 'Modul praktikum',
+    kategori: 'modul',
+    deskripsi: 'Tambahkan berkas PDF atau tautan Google Drive.',
+    contoh: true,
+  },
+  {
+    judul: 'Template laporan praktikum',
+    kategori: 'template',
+    deskripsi: 'Tambahkan berkas Word atau LaTeX.',
+    contoh: true,
+  },
+  {
+    judul: 'Prakiraan cuaca eksperimental ITB',
+    kategori: 'data',
+    deskripsi: 'Prakiraan dari Program Studi Meteorologi.',
+    tautan: 'http://weather.meteo.itb.ac.id/',
+  },
+  { judul: 'BMKG', kategori: 'data', deskripsi: 'Prakiraan dan peringatan dini resmi.', tautan: 'https://www.bmkg.go.id/' },
+]
+
+export const prestasi: Prestasi[] = [
+  { judul: 'Nama penghargaan', peraih: 'Nama peraih', tahun: 2026, penyelenggara: 'Penyelenggara', contoh: true },
+]
+
+export const alumni: Alumni[] = [
+  {
+    nama: 'Nama alumni',
+    angkatan: '20XX',
+    pekerjaan: 'Pekerjaan dan instansi',
+    cerita: 'Ceritakan perjalanan kariernya sejak lulus dari Meteorologi ITB.',
+    contoh: true,
+  },
+]
