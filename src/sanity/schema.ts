@@ -1,5 +1,5 @@
 import { defineArrayMember, defineField, defineType } from 'sanity'
-import { KATEGORI_BERITA, KATEGORI_SUMBER } from '@/lib/tipe'
+import { KATEGORI_BERITA, KATEGORI_SUMBER, LAMBANG } from '@/lib/tipe'
 
 const wajib = (nama: string, title: string, type = 'string', lain = {}) =>
   defineField({ name: nama, title, type, validation: (r: any) => r.required(), ...lain } as any)
@@ -93,6 +93,7 @@ const divisi = defineType({
   type: 'document',
   fields: [
     wajib('nama', 'Nama'),
+    defineField({ name: 'lambang', title: 'Lambang', type: 'string', ...pilihan(LAMBANG) } as any),
     wajib('deskripsi', 'Tugas utama', 'text', { rows: 3 }),
     defineField({ name: 'proker', title: 'Program kerja', type: 'array', of: [{ type: 'string' }] }),
     defineField({
@@ -181,6 +182,10 @@ const pengaturan = defineType({
     defineField({ name: 'alamat', title: 'Alamat sekretariat', type: 'text', rows: 2 }),
     defineField({ name: 'email', title: 'Email', type: 'string' }),
     defineField({ name: 'instagram', title: 'Username Instagram', type: 'string' }),
+    defineField({ name: 'tiktok', title: 'Username TikTok', type: 'string' }),
+    defineField({ name: 'x', title: 'Username X', type: 'string' }),
+    defineField({ name: 'linkedin', title: 'Tautan LinkedIn', type: 'url' }),
+    defineField({ name: 'youtube', title: 'Tautan YouTube', type: 'url' }),
     defineField({
       name: 'formKontak',
       title: 'Google Form kontak',
