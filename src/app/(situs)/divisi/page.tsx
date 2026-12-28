@@ -19,6 +19,7 @@ export default async function HalamanDivisi() {
           <div className="divisi-isi">
             <h2>{d.nama} <Contoh jika={d.contoh} /></h2>
             <p>{d.deskripsi}</p>
+            {d.tautan && <p className="divisi-tautan"><a href={d.tautan}>Kunjungi situs {d.nama}</a></p>}
             {d.bidang?.length ? (
               <dl className="bidang">
                 {d.bidang.map((b) => <div key={b.nama}><dt>{b.nama}</dt><dd>{b.tugas}</dd></div>)}
