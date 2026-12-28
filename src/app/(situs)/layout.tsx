@@ -35,6 +35,7 @@ export default async function LayoutSitus({ children }: { children: React.ReactN
             {p.x && <li><a href={`https://x.com/${p.x}`}>X @{p.x}</a></li>}
             {p.linkedin && <li><a href={p.linkedin}>LinkedIn</a></li>}
             {p.youtube && <li><a href={p.youtube}>YouTube</a></li>}
+            {p.linktree && <li><a href={p.linktree}>Linktree</a></li>}
           </ul>
         </div>
       </footer>
