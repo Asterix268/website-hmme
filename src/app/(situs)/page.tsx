@@ -14,7 +14,7 @@ export default async function Beranda() {
   return (
     <>
       <PetaCuaca>
-        <h1>Himpunan Mahasiswa Meteorologi ITB</h1>
+        <h1>Himpunan Mahasiswa Meteorologi “Atmosphaira” ITB</h1>
         <p>{p.pengantar}</p>
         <div className="aksi">
           <Link href="/tentang" className="tombol">Kenali Atmosphaira</Link>
