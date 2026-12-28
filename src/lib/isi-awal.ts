@@ -183,10 +183,15 @@ export const divisi: Divisi[] = [
     proker: ['Rekap bulanan kegiatan', 'Profil anggota inspiratif', 'Linktree himpunan'],
   },
   {
-    nama: 'BSO Zephyrus',
+    nama: 'BO Zephyrus',
     deskripsi:
-      'Badan semi-otonom yang membawa ilmu meteorologi ke masyarakat, antara lain lewat edukasi bencana hidrometeorologi di Majalaya.',
-    proker: ['Ngaguar Banjir Majalaya', 'Edukasi bencana untuk siswa SMA'],
+      'Badan otonom HMME untuk pengabdian masyarakat, dengan fokus pada peringatan dini dan pengurangan risiko banjir di Majalaya.',
+    tautan: 'https://zephyrusitb.com/',
+    proker: [
+      'Peringatan dini banjir dengan alat Z-ONA',
+      'Pemodelan WRF-Hydro untuk Citarum Hulu',
+      'Z-INSPACT, pelatihan warga dan pelajar',
+    ],
   },
 ]
 
@@ -248,6 +253,12 @@ export const sumber: Sumber[] = [
     kategori: 'data',
     deskripsi: 'Prakiraan dari Program Studi Meteorologi.',
     tautan: 'http://weather.meteo.itb.ac.id/',
+  },
+  {
+    judul: 'Pemantauan hujan dan muka air Majalaya',
+    kategori: 'data',
+    deskripsi: 'Data stasiun Selakaso, Cibangoak, Ciharus, dan Sanding dari BO Zephyrus.',
+    tautan: 'https://zephyrusitb.com/',
   },
   { judul: 'BMKG', kategori: 'data', deskripsi: 'Prakiraan dan peringatan dini resmi.', tautan: 'https://www.bmkg.go.id/' },
 ]
