@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import { Contoh, JudulHalaman, Kosong } from '@/components/Bagian'
 import { ambilDivisi } from '@/lib/data'
 
@@ -11,7 +12,10 @@ export default async function HalamanDivisi() {
       <JudulHalaman judul="Divisi dan biro">Siapa mengerjakan apa di himpunan, beserta program kerjanya.</JudulHalaman>
       {!divisi.length && <Kosong>Daftar divisi belum ditambahkan.</Kosong>}
       {divisi.map((d) => (
-        <section key={d.nama} className="divisi">
+        <section key={d.nama} className={d.lambang ? 'divisi berlambang' : 'divisi'}>
+          {d.lambang && (
+            <div className="lambang"><Image src={`/gdv/${d.lambang}.webp`} alt="" width={200} height={200} /></div>
+          )}
           <div>
             <h2>{d.nama} <Contoh jika={d.contoh} /></h2>
             <p>{d.deskripsi}</p>
