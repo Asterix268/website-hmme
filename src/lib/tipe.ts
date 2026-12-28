@@ -21,8 +21,8 @@ export const KATEGORI_SUMBER = {
 export const LAMBANG = {
   ketua: 'Head of HMME',
   gensec: 'Gensec',
-  od: 'OD',
-  spd: 'S&PD',
+  od: 'Organizational Development',
+  spd: 'Science & Professional Development',
   internal: 'Internal',
   external: 'External',
   medcom: 'Med&Com',
@@ -94,6 +94,7 @@ export type Pengaturan = {
   x?: string | null
   linkedin?: string | null
   youtube?: string | null
+  linktree?: string | null
   formKontak?: string | null
   formDaftar?: string | null
 }

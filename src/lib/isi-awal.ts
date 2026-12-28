@@ -13,6 +13,8 @@ export const pengaturan: Pengaturan = {
   instagram: 'atmosphairaitb',
   tiktok: 'atmosphaira_itb',
   x: 'HMMEITB',
+  youtube: 'https://www.youtube.com/@HMME_Atmosphaira_ITB',
+  linktree: 'https://linktr.ee/atmosphaira_itb',
 }
 
 export const berita: Berita[] = [
