@@ -17,6 +17,18 @@ export const KATEGORI_SUMBER = {
   data: 'Data & prakiraan',
 } as const
 
+/** Lambang burung dari GDV HMME 2026, berkasnya di public/gdv. */
+export const LAMBANG = {
+  ketua: 'Head of HMME',
+  gensec: 'Gensec',
+  od: 'OD',
+  spd: 'S&PD',
+  internal: 'Internal',
+  external: 'External',
+  medcom: 'Med&Com',
+} as const
+export type Lambang = keyof typeof LAMBANG
+
 export type KategoriBerita = keyof typeof KATEGORI_BERITA
 export type KategoriSumber = keyof typeof KATEGORI_SUMBER
 
@@ -48,6 +60,7 @@ export type Kegiatan = Contoh & {
 }
 export type Divisi = Contoh & {
   nama: string
+  lambang?: Lambang | null
   deskripsi: string
   proker?: string[] | null
   anggota?: { nama: string; peran?: string }[] | null
@@ -77,6 +90,10 @@ export type Pengaturan = {
   alamat: string
   email?: string | null
   instagram: string
+  tiktok?: string | null
+  x?: string | null
+  linkedin?: string | null
+  youtube?: string | null
   formKontak?: string | null
   formDaftar?: string | null
 }

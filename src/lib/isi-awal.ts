@@ -3,6 +3,7 @@
  * Yang bertanda `contoh: true` adalah pengganti sementara, bukan data himpunan.
  * Berita di bawah diringkas dari meteo.itb.ac.id dan menautkan ke sumbernya.
  */
+import { LAMBANG } from './tipe'
 import type { Alumni, Berita, Divisi, Kegiatan, Pengaturan, Pengurus, Prestasi, Sumber } from './tipe'
 
 export const pengaturan: Pengaturan = {
@@ -10,6 +11,8 @@ export const pengaturan: Pengaturan = {
     'Rumah bagi mahasiswa Meteorologi ITB untuk belajar membaca atmosfer, berkegiatan, dan berbagi ilmunya ke masyarakat.',
   alamat: 'Program Studi Meteorologi, Gedung Labtek XI Lt. 2, Jalan Ganesha No. 10, Bandung 40132',
   instagram: 'atmosphairaitb',
+  tiktok: 'atmosphaira_itb',
+  x: 'HMMEITB',
 }
 
 export const berita: Berita[] = [
@@ -76,23 +79,30 @@ export const kegiatan: Kegiatan[] = [
 ]
 
 export const divisi: Divisi[] = [
+  // Nama divisi mengikuti GDV HMME 2026.
+  ...(['gensec', 'od', 'spd', 'internal', 'external', 'medcom'] as const).map((lambang) => ({
+    nama: LAMBANG[lambang],
+    lambang,
+    deskripsi: 'Jelaskan tugas utama divisi ini dalam satu atau dua kalimat.',
+    proker: ['Nama program kerja'],
+    contoh: true,
+  })),
   {
     nama: 'BSO Zephyrus',
     deskripsi:
       'Badan semi-otonom yang membawa ilmu meteorologi ke masyarakat, antara lain lewat edukasi bencana hidrometeorologi di Majalaya.',
     proker: ['Ngaguar Banjir Majalaya', 'Edukasi bencana untuk siswa SMA'],
   },
-  ...['pertama', 'kedua', 'ketiga'].map((n) => ({
-    nama: `Divisi ${n}`,
-    deskripsi: 'Jelaskan tugas utama divisi ini dalam satu atau dua kalimat.',
-    proker: ['Nama program kerja'],
+]
+
+export const pengurus: Pengurus[] = [
+  { jabatan: 'Head of HMME “Atmosphaira” ITB', nama: 'Adinda Cahya Ramadhani' },
+  ...(['gensec', 'od', 'spd', 'internal', 'external', 'medcom'] as const).map((l) => ({
+    jabatan: `Head of ${LAMBANG[l]}`,
+    nama: 'Nama pengurus',
     contoh: true,
   })),
 ]
-
-export const pengurus: Pengurus[] = ['Ketua himpunan', 'Sekretaris', 'Bendahara', 'Ketua BSO Zephyrus'].map(
-  (jabatan) => ({ jabatan, nama: 'Nama pengurus', contoh: true }),
-)
 
 export const sumber: Sumber[] = [
   {
