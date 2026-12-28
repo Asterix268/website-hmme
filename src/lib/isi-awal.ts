@@ -107,14 +107,27 @@ export const pengurus: Pengurus[] = [
 ]
 
 export const sumber: Sumber[] = [
+  // Folder Google Drive di bawah aksesnya terbatas. Pengaturan aksesnya ada di Drive, bukan di website.
   {
-    judul: 'ME Library: materi kuliah',
+    judul: 'ME Library HMME',
+    kategori: 'materi',
+    deskripsi: 'Google Drive himpunan berisi materi kuliah, bank soal, buku, dan rekaman tutorial. Khusus akun yang sudah diberi akses.',
+    tautan: 'https://drive.google.com/drive/folders/19fBqYI9cvXxf370x8pk7DpYdisHwTjY-',
+  },
+  {
+    judul: 'Materi perkuliahan semester 3–7',
+    kategori: 'materi',
+    deskripsi: 'Bagian dari ME Library HMME, dikelompokkan per semester. Khusus akun yang sudah diberi akses.',
+    tautan: 'https://drive.google.com/drive/folders/1mJZo4Jh0X5-9bCVx8iuP3sosO4PTvDnM',
+  },
+  {
+    judul: 'Materi di situs prodi',
     kategori: 'materi',
     deskripsi: 'Kumpulan materi di situs Program Studi Meteorologi.',
     tautan: 'https://meteo.itb.ac.id/?page_id=2445&lang=id',
   },
   {
-    judul: 'ME Library: buku referensi',
+    judul: 'Buku referensi di situs prodi',
     kategori: 'materi',
     deskripsi: 'Daftar buku di situs Program Studi Meteorologi.',
     tautan: 'https://meteo.itb.ac.id/?page_id=2461&lang=id',
@@ -126,10 +139,10 @@ export const sumber: Sumber[] = [
     tautan: 'https://www2.mmm.ucar.edu/wrf/users/',
   },
   {
-    judul: 'Modul praktikum',
+    judul: 'Modul COMET MetEd versi bahasa Indonesia',
     kategori: 'modul',
-    deskripsi: 'Tambahkan berkas PDF atau tautan Google Drive.',
-    contoh: true,
+    deskripsi: 'Folder praktikum di ME Library HMME. Khusus akun yang sudah diberi akses.',
+    tautan: 'https://drive.google.com/drive/folders/1Kw0Q7rH5Undk8za3GHV6LPUoWRwYzp0k',
   },
   {
     judul: 'Template laporan praktikum',
