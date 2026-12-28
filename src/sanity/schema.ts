@@ -95,6 +95,20 @@ const divisi = defineType({
     wajib('nama', 'Nama'),
     defineField({ name: 'lambang', title: 'Lambang', type: 'string', ...pilihan(LAMBANG) } as any),
     wajib('deskripsi', 'Tugas utama', 'text', { rows: 3 }),
+    defineField({
+      name: 'bidang',
+      title: 'Bidang di dalam divisi',
+      type: 'array',
+      of: [
+        defineArrayMember({
+          type: 'object',
+          fields: [
+            defineField({ name: 'nama', title: 'Nama bidang', type: 'string' }),
+            defineField({ name: 'tugas', title: 'Tugas', type: 'text', rows: 3 }),
+          ],
+        }),
+      ],
+    }),
     defineField({ name: 'proker', title: 'Program kerja', type: 'array', of: [{ type: 'string' }] }),
     defineField({
       name: 'anggota',
